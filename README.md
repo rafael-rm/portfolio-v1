@@ -1,75 +1,52 @@
-# Rafael Rodrigues | Portfolio
+# Rafael Rodrigues · Portfolio v1
 
-Personal portfolio website built with React, TypeScript, and CSS Modules.
+This repository preserves the first version of my personal website, originally hosted at `rafaelrm.dev`. I built it to share my work on healthcare scheduling and fleet management systems, alongside six personal projects.
 
-🔗 **Live:** [rafaelrm.dev](https://rafaelrm.dev)
+## Desktop · English
 
-## Tech Stack
+[![Rafael Rodrigues’s homepage with section navigation, a short introduction and contact links](docs/screenshots/desktop-home.png)](docs/screenshots/desktop-full.png)
 
-- **React 19** - UI library
-- **TypeScript** - Type safety
-- **Vite** - Build tool & dev server
-- **CSS Modules** - Scoped styling
-- **Framer Motion** - Animations
+[View the full page](docs/screenshots/desktop-full.png) · [Experience timeline](docs/screenshots/desktop-experience.png) · [Project gallery](docs/screenshots/desktop-projects.png)
 
-## Features
+## Mobile · Brazilian Portuguese
 
-- Bilingual support (EN/PT) with browser detection
-- Dark theme with emerald accent
-- Fully responsive (mobile, tablet, desktop)
-- Smooth scroll navigation
-- Subtle scroll-triggered animations
+<p>
+  <a href="docs/screenshots/mobile-home.png"><img src="docs/screenshots/mobile-home.png" width="32%" alt="Mobile introduction with contact and GitHub links"></a>
+  <a href="docs/screenshots/mobile-skills.png"><img src="docs/screenshots/mobile-skills.png" width="32%" alt="Technical skills grouped by languages, frameworks and tools"></a>
+  <a href="docs/screenshots/mobile-contact.png"><img src="docs/screenshots/mobile-contact.png" width="32%" alt="Contact section and footer on a phone"></a>
+</p>
 
-## Getting Started
+Both layouts support English and Brazilian Portuguese. The site uses the browser language on the first visit and remembers the visitor’s choice.
 
-```bash
-# Install dependencies
-npm install
+## Run locally
 
-# Start dev server
+With Node.js 22.12 or later and npm installed, run these commands from the repository root.
+
+```sh
+npm ci
 npm run dev
-
-# Build for production
-npm run build
-
-# Preview production build
-npm run preview
 ```
 
-## Project Structure
+Open the local URL that Vite prints in the terminal.
 
-```
-src/
-├── components/        # Reusable UI components
-│   ├── layout/        # Container, Section
-│   └── ui/            # Button, Card, Badge
-├── features/          # Page sections
-│   ├── header/        # Navigation + language toggle
-│   ├── hero/          # Intro section
-│   ├── about/         # Bio
-│   ├── skills/        # Technical skills
-│   ├── experience/    # Work history timeline
-│   ├── projects/      # Project cards
-│   ├── contact/       # CTA section
-│   └── footer/        # Copyright
-├── context/           # React contexts (i18n)
-├── data/              # Static content
-│   ├── translations.ts
-│   ├── projects.ts
-│   ├── skills.ts
-│   └── experience.ts
-└── styles/            # Global styles & tokens
-```
+| Command | Purpose |
+| --- | --- |
+| `npm run build` | Check types and build the site in `dist/` |
+| `npm run preview` | Serve the production build locally |
+| `npm run lint` | Check the source with ESLint |
+| `npm run format` | Format the source with Prettier |
 
-## Scripts
+## Source guide
 
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start development server |
-| `npm run build` | Build for production |
-| `npm run preview` | Preview production build |
-| `npm run lint` | Run ESLint |
-| `npm run format` | Format code with Prettier |
+The site uses React 19, TypeScript, Vite, CSS Modules and Framer Motion.
+
+| Directory | Contents |
+| --- | --- |
+| [`src/features`](src/features) | Page sections, including the timeline and project gallery |
+| [`src/components`](src/components) | Shared layout components, buttons, badges and cards |
+| [`src/data`](src/data) | Translations, skills, work history and project details |
+| [`src/context`](src/context) | Language detection and saved preferences |
+| [`src/styles`](src/styles) | Global styles, colors, type sizes and spacing |
 
 ## License
 
